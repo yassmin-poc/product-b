@@ -8,7 +8,7 @@
     "@yassmin-poc/nx-plugin": "0.1.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
+    "@commitlint/cli": "21.3.0",
     "@nx/workspace": "24.0.6",
     "@yassmin-poc/commitlint-config": "0.1.0",
     "@yassmin-poc/standards": "0.1.0",
